@@ -1,0 +1,1 @@
+"""AI Study & Knowledge Assistant."""

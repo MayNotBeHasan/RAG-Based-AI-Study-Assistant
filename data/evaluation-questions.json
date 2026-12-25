@@ -1,0 +1,22 @@
+[
+  {"id":1,"type":"direct","question":"What does supervised learning use?","facts":[["Machine-Learning.pdf",1,0]]},
+  {"id":2,"type":"direct","question":"What percentage is used for training in the classroom dataset?","facts":[["Machine-Learning.pdf",1,2]]},
+  {"id":3,"type":"direct","question":"When does early stopping end training?","facts":[["Machine-Learning.pdf",2,2]]},
+  {"id":4,"type":"direct","question":"What does the F1 score combine?","facts":[["Machine-Learning.pdf",3,2]]},
+  {"id":5,"type":"direct","question":"How is the arithmetic mean calculated?","facts":[["Statistics.pdf",1,0]]},
+  {"id":6,"type":"direct","question":"Is the median sensitive to extreme values?","facts":[["Statistics.pdf",1,2]]},
+  {"id":7,"type":"direct","question":"What denominator does sample variance use?","facts":[["Statistics.pdf",2,1]]},
+  {"id":8,"type":"direct","question":"Is a Python list mutable?","facts":[["Python-Basics.pdf",1,0]]},
+  {"id":9,"type":"direct","question":"What must dictionary keys be?","facts":[["Python-Basics.pdf",2,1]]},
+  {"id":10,"type":"direct","question":"What keyword does a generator function use?","facts":[["Python-Basics.pdf",3,0]]},
+  {"id":11,"type":"multi","question":"How does the training split update the model and when does early stopping end training?","facts":[["Machine-Learning.pdf",1,3],["Machine-Learning.pdf",2,2]]},
+  {"id":12,"type":"multi","question":"How can overfitting be reduced and what does the F1 score combine?","facts":[["Machine-Learning.pdf",2,3],["Machine-Learning.pdf",3,2]]},
+  {"id":13,"type":"multi","question":"Why is the median less sensitive to extreme values and how is sample variance calculated?","facts":[["Statistics.pdf",1,2],["Statistics.pdf",2,1]]},
+  {"id":14,"type":"multi","question":"What units does standard deviation have and how is standard error calculated?","facts":[["Statistics.pdf",2,3],["Statistics.pdf",3,0]]},
+  {"id":15,"type":"multi","question":"How does a Python list differ from a tuple and how does a generator produce values?","facts":[["Python-Basics.pdf",1,0],["Python-Basics.pdf",1,1],["Python-Basics.pdf",3,1]]},
+  {"id":16,"type":"absent","question":"What is the classroom learning rate?","facts":[]},
+  {"id":17,"type":"absent","question":"What is the maximum Python recursion depth?","facts":[]},
+  {"id":18,"type":"absent","question":"What is the capital of France?","facts":[]},
+  {"id":19,"type":"absent","question":"Who invented the Python programming language?","facts":[]},
+  {"id":20,"type":"absent","question":"What is the current price of gold?","facts":[]}
+]

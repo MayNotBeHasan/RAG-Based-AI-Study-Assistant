@@ -1,0 +1,39 @@
+{
+  "image_extracted_text": [
+    "THE MEDIAN IS THE MIDDLE VALUE OF SORTED OBSERVATIONS."
+  ],
+  "image_answer": {
+    "answer": "THE MEDIAN IS THE MIDDLE VALUE OF SORTED OBSERVATIONS. [Median-Image.png, p. 1]",
+    "citations": [
+      {
+        "document": "Median-Image.png:77cde84ec7f9",
+        "page": 1,
+        "evidence": "THE MEDIAN IS THE MIDDLE VALUE OF SORTED OBSERVATIONS."
+      }
+    ],
+    "usage": {
+      "input_tokens": 44,
+      "output_tokens": 39,
+      "estimated_usd": 0.0,
+      "latency_ms": 1077.84,
+      "cache_hit": false
+    }
+  },
+  "worksheet_answer": {
+    "answer": "The median and mean can differ when observations are unevenly distributed. [Worksheet-Review.txt, p. 1]",
+    "citations": [
+      {
+        "document": "Worksheet-Review.txt:ddb834bddeb6",
+        "page": 1,
+        "evidence": "The median and mean can differ when observations are unevenly distributed."
+      }
+    ],
+    "usage": {
+      "input_tokens": 35,
+      "output_tokens": 14,
+      "estimated_usd": 0.0,
+      "latency_ms": 294.21,
+      "cache_hit": false
+    }
+  }
+}

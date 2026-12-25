@@ -1,0 +1,698 @@
+[
+  {
+    "id": 1,
+    "type": "direct",
+    "question": "What does supervised learning use?",
+    "facts": [
+      [
+        "Machine-Learning.pdf",
+        1,
+        0
+      ]
+    ],
+    "expected_facts": [
+      "Supervised learning uses labeled examples to learn a mapping from inputs to targets."
+    ],
+    "answer": "Supervised learning uses labeled examples to learn a mapping from inputs to targets. [Machine-Learning.pdf, p. 1]",
+    "citations": [
+      {
+        "document": "Machine-Learning.pdf:adb7c0d697f9",
+        "page": 1,
+        "evidence": "Supervised learning uses labeled examples to learn a mapping from inputs to targets."
+      }
+    ],
+    "correct": true,
+    "source_accurate": true,
+    "declined": false,
+    "response_ms": 746.56,
+    "usage": {
+      "input_tokens": 42,
+      "output_tokens": 16,
+      "estimated_usd": 0.0,
+      "latency_ms": 746.34,
+      "cache_hit": false,
+      "grounding_replacements": 1
+    }
+  },
+  {
+    "id": 2,
+    "type": "direct",
+    "question": "What percentage is used for training in the classroom dataset?",
+    "facts": [
+      [
+        "Machine-Learning.pdf",
+        1,
+        2
+      ]
+    ],
+    "expected_facts": [
+      "The classroom dataset uses 70 percent for training, 15 percent for validation, and 15 percent for testing."
+    ],
+    "answer": "The classroom dataset uses 70 percent for training, 15 percent for validation, and 15 percent for testing. [Machine-Learning.pdf, p. 1]",
+    "citations": [
+      {
+        "document": "Machine-Learning.pdf:adb7c0d697f9",
+        "page": 1,
+        "evidence": "The classroom dataset uses 70 percent for training, 15 percent for validation, and 15 percent for testing."
+      }
+    ],
+    "correct": true,
+    "source_accurate": true,
+    "declined": false,
+    "response_ms": 255.55,
+    "usage": {
+      "input_tokens": 46,
+      "output_tokens": 3,
+      "estimated_usd": 0.0,
+      "latency_ms": 255.51,
+      "cache_hit": false,
+      "grounding_replacements": 1
+    }
+  },
+  {
+    "id": 3,
+    "type": "direct",
+    "question": "When does early stopping end training?",
+    "facts": [
+      [
+        "Machine-Learning.pdf",
+        2,
+        2
+      ]
+    ],
+    "expected_facts": [
+      "Early stopping ends training when validation performance stops improving."
+    ],
+    "answer": "Early stopping ends training when validation performance stops improving. [Machine-Learning.pdf, p. 2]",
+    "citations": [
+      {
+        "document": "Machine-Learning.pdf:adb7c0d697f9",
+        "page": 2,
+        "evidence": "Early stopping ends training when validation performance stops improving."
+      }
+    ],
+    "correct": true,
+    "source_accurate": true,
+    "declined": false,
+    "response_ms": 300.6,
+    "usage": {
+      "input_tokens": 32,
+      "output_tokens": 7,
+      "estimated_usd": 0.0,
+      "latency_ms": 300.56,
+      "cache_hit": false,
+      "grounding_replacements": 1
+    }
+  },
+  {
+    "id": 4,
+    "type": "direct",
+    "question": "What does the F1 score combine?",
+    "facts": [
+      [
+        "Machine-Learning.pdf",
+        3,
+        2
+      ]
+    ],
+    "expected_facts": [
+      "The F1 score is the harmonic mean of precision and recall."
+    ],
+    "answer": "The F1 score is the harmonic mean of precision and recall. [Machine-Learning.pdf, p. 3]",
+    "citations": [
+      {
+        "document": "Machine-Learning.pdf:adb7c0d697f9",
+        "page": 3,
+        "evidence": "The F1 score is the harmonic mean of precision and recall."
+      }
+    ],
+    "correct": true,
+    "source_accurate": true,
+    "declined": false,
+    "response_ms": 481.42,
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 17,
+      "estimated_usd": 0.0,
+      "latency_ms": 481.39,
+      "cache_hit": false,
+      "grounding_replacements": 1
+    }
+  },
+  {
+    "id": 5,
+    "type": "direct",
+    "question": "How is the arithmetic mean calculated?",
+    "facts": [
+      [
+        "Statistics.pdf",
+        1,
+        0
+      ]
+    ],
+    "expected_facts": [
+      "The arithmetic mean is the sum of observations divided by their count."
+    ],
+    "answer": "The arithmetic mean is the sum of observations divided by their count. [Statistics.pdf, p. 1]",
+    "citations": [
+      {
+        "document": "Statistics.pdf:5ae5585e3ef1",
+        "page": 1,
+        "evidence": "The arithmetic mean is the sum of observations divided by their count."
+      }
+    ],
+    "correct": true,
+    "source_accurate": true,
+    "declined": false,
+    "response_ms": 497.12,
+    "usage": {
+      "input_tokens": 43,
+      "output_tokens": 19,
+      "estimated_usd": 0.0,
+      "latency_ms": 497.08,
+      "cache_hit": false,
+      "grounding_replacements": 1
+    }
+  },
+  {
+    "id": 6,
+    "type": "direct",
+    "question": "Is the median sensitive to extreme values?",
+    "facts": [
+      [
+        "Statistics.pdf",
+        1,
+        2
+      ]
+    ],
+    "expected_facts": [
+      "The median is less sensitive to extreme values than the mean."
+    ],
+    "answer": "The median is less sensitive to extreme values than the mean. [Statistics.pdf, p. 1]",
+    "citations": [
+      {
+        "document": "Statistics.pdf:5ae5585e3ef1",
+        "page": 1,
+        "evidence": "The median is less sensitive to extreme values than the mean."
+      }
+    ],
+    "correct": true,
+    "source_accurate": true,
+    "declined": false,
+    "response_ms": 412.26,
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 13,
+      "estimated_usd": 0.0,
+      "latency_ms": 412.23,
+      "cache_hit": false,
+      "grounding_replacements": 1
+    }
+  },
+  {
+    "id": 7,
+    "type": "direct",
+    "question": "What denominator does sample variance use?",
+    "facts": [
+      [
+        "Statistics.pdf",
+        2,
+        1
+      ]
+    ],
+    "expected_facts": [
+      "The sample variance divides the sum of squared deviations by n minus one."
+    ],
+    "answer": "The sample variance divides the sum of squared deviations by n minus one. [Statistics.pdf, p. 2]",
+    "citations": [
+      {
+        "document": "Statistics.pdf:5ae5585e3ef1",
+        "page": 2,
+        "evidence": "The sample variance divides the sum of squared deviations by n minus one."
+      }
+    ],
+    "correct": true,
+    "source_accurate": true,
+    "declined": false,
+    "response_ms": 307.94,
+    "usage": {
+      "input_tokens": 44,
+      "output_tokens": 6,
+      "estimated_usd": 0.0,
+      "latency_ms": 307.9,
+      "cache_hit": false,
+      "grounding_replacements": 1
+    }
+  },
+  {
+    "id": 8,
+    "type": "direct",
+    "question": "Is a Python list mutable?",
+    "facts": [
+      [
+        "Python-Basics.pdf",
+        1,
+        0
+      ]
+    ],
+    "expected_facts": [
+      "A Python list is an ordered mutable sequence."
+    ],
+    "answer": "A Python list is an ordered mutable sequence. [Python-Basics.pdf, p. 1]",
+    "citations": [
+      {
+        "document": "Python-Basics.pdf:981f27854968",
+        "page": 1,
+        "evidence": "A Python list is an ordered mutable sequence."
+      }
+    ],
+    "correct": true,
+    "source_accurate": true,
+    "declined": false,
+    "response_ms": 377.45,
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 12,
+      "estimated_usd": 0.0,
+      "latency_ms": 377.42,
+      "cache_hit": false,
+      "grounding_replacements": 0
+    }
+  },
+  {
+    "id": 9,
+    "type": "direct",
+    "question": "What must dictionary keys be?",
+    "facts": [
+      [
+        "Python-Basics.pdf",
+        2,
+        1
+      ]
+    ],
+    "expected_facts": [
+      "Dictionary keys must be hashable."
+    ],
+    "answer": "Dictionary keys must be hashable. [Python-Basics.pdf, p. 2]",
+    "citations": [
+      {
+        "document": "Python-Basics.pdf:981f27854968",
+        "page": 2,
+        "evidence": "Dictionary keys must be hashable."
+      }
+    ],
+    "correct": true,
+    "source_accurate": true,
+    "declined": false,
+    "response_ms": 282.82,
+    "usage": {
+      "input_tokens": 29,
+      "output_tokens": 4,
+      "estimated_usd": 0.0,
+      "latency_ms": 282.79,
+      "cache_hit": false,
+      "grounding_replacements": 1
+    }
+  },
+  {
+    "id": 10,
+    "type": "direct",
+    "question": "What keyword does a generator function use?",
+    "facts": [
+      [
+        "Python-Basics.pdf",
+        3,
+        0
+      ]
+    ],
+    "expected_facts": [
+      "A generator function uses yield to produce values lazily."
+    ],
+    "answer": "A generator function uses yield to produce values lazily. [Python-Basics.pdf, p. 3]",
+    "citations": [
+      {
+        "document": "Python-Basics.pdf:981f27854968",
+        "page": 3,
+        "evidence": "A generator function uses yield to produce values lazily."
+      }
+    ],
+    "correct": true,
+    "source_accurate": true,
+    "declined": false,
+    "response_ms": 261.99,
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 2,
+      "estimated_usd": 0.0,
+      "latency_ms": 261.96,
+      "cache_hit": false,
+      "grounding_replacements": 1
+    }
+  },
+  {
+    "id": 11,
+    "type": "multi",
+    "question": "How does the training split update the model and when does early stopping end training?",
+    "facts": [
+      [
+        "Machine-Learning.pdf",
+        1,
+        3
+      ],
+      [
+        "Machine-Learning.pdf",
+        2,
+        2
+      ]
+    ],
+    "expected_facts": [
+      "The training split updates model parameters, while the validation split guides model selection.",
+      "Early stopping ends training when validation performance stops improving."
+    ],
+    "answer": "The training split updates model parameters, while the validation split guides model selection. [Machine-Learning.pdf, p. 1]\n\nEarly stopping ends training when validation performance stops improving. [Machine-Learning.pdf, p. 2]",
+    "citations": [
+      {
+        "document": "Machine-Learning.pdf:adb7c0d697f9",
+        "page": 1,
+        "evidence": "The training split updates model parameters, while the validation split guides model selection."
+      },
+      {
+        "document": "Machine-Learning.pdf:adb7c0d697f9",
+        "page": 2,
+        "evidence": "Early stopping ends training when validation performance stops improving."
+      }
+    ],
+    "correct": true,
+    "source_accurate": true,
+    "declined": false,
+    "response_ms": 1099.16,
+    "usage": {
+      "input_tokens": 87,
+      "output_tokens": 23,
+      "estimated_usd": 0.0,
+      "latency_ms": 1099.12,
+      "cache_hit": false,
+      "grounding_replacements": 1
+    }
+  },
+  {
+    "id": 12,
+    "type": "multi",
+    "question": "How can overfitting be reduced and what does the F1 score combine?",
+    "facts": [
+      [
+        "Machine-Learning.pdf",
+        2,
+        3
+      ],
+      [
+        "Machine-Learning.pdf",
+        3,
+        2
+      ]
+    ],
+    "expected_facts": [
+      "Regularization and early stopping can reduce overfitting.",
+      "The F1 score is the harmonic mean of precision and recall."
+    ],
+    "answer": "Regularization and early stopping can reduce overfitting. [Machine-Learning.pdf, p. 2]\n\nThe F1 score is the harmonic mean of precision and recall. [Machine-Learning.pdf, p. 3]",
+    "citations": [
+      {
+        "document": "Machine-Learning.pdf:adb7c0d697f9",
+        "page": 2,
+        "evidence": "Regularization and early stopping can reduce overfitting."
+      },
+      {
+        "document": "Machine-Learning.pdf:adb7c0d697f9",
+        "page": 3,
+        "evidence": "The F1 score is the harmonic mean of precision and recall."
+      }
+    ],
+    "correct": true,
+    "source_accurate": true,
+    "declined": false,
+    "response_ms": 1806.89,
+    "usage": {
+      "input_tokens": 86,
+      "output_tokens": 29,
+      "estimated_usd": 0.0,
+      "latency_ms": 1806.85,
+      "cache_hit": false,
+      "grounding_replacements": 1
+    }
+  },
+  {
+    "id": 13,
+    "type": "multi",
+    "question": "Why is the median less sensitive to extreme values and how is sample variance calculated?",
+    "facts": [
+      [
+        "Statistics.pdf",
+        1,
+        2
+      ],
+      [
+        "Statistics.pdf",
+        2,
+        1
+      ]
+    ],
+    "expected_facts": [
+      "The median is less sensitive to extreme values than the mean.",
+      "The sample variance divides the sum of squared deviations by n minus one."
+    ],
+    "answer": "The median is less sensitive to extreme values than the mean. [Statistics.pdf, p. 1]\n\nThe sample variance divides the sum of squared deviations by n minus one. [Statistics.pdf, p. 2]",
+    "citations": [
+      {
+        "document": "Statistics.pdf:5ae5585e3ef1",
+        "page": 1,
+        "evidence": "The median is less sensitive to extreme values than the mean."
+      },
+      {
+        "document": "Statistics.pdf:5ae5585e3ef1",
+        "page": 2,
+        "evidence": "The sample variance divides the sum of squared deviations by n minus one."
+      }
+    ],
+    "correct": true,
+    "source_accurate": true,
+    "declined": false,
+    "response_ms": 1561.59,
+    "usage": {
+      "input_tokens": 93,
+      "output_tokens": 29,
+      "estimated_usd": 0.0,
+      "latency_ms": 1561.55,
+      "cache_hit": false,
+      "grounding_replacements": 1
+    }
+  },
+  {
+    "id": 14,
+    "type": "multi",
+    "question": "What units does standard deviation have and how is standard error calculated?",
+    "facts": [
+      [
+        "Statistics.pdf",
+        2,
+        3
+      ],
+      [
+        "Statistics.pdf",
+        3,
+        0
+      ]
+    ],
+    "expected_facts": [
+      "Standard deviation has the original units of the observations.",
+      "The standard error of the sample mean is the sample standard deviation divided by the square root of the sample size."
+    ],
+    "answer": "Standard deviation has the original units of the observations. [Statistics.pdf, p. 2]\n\nThe standard error of the sample mean is the sample standard deviation divided by the square root of the sample size. [Statistics.pdf, p. 3]",
+    "citations": [
+      {
+        "document": "Statistics.pdf:5ae5585e3ef1",
+        "page": 2,
+        "evidence": "Standard deviation has the original units of the observations."
+      },
+      {
+        "document": "Statistics.pdf:5ae5585e3ef1",
+        "page": 3,
+        "evidence": "The standard error of the sample mean is the sample standard deviation divided by the square root of the sample size."
+      }
+    ],
+    "correct": true,
+    "source_accurate": true,
+    "declined": false,
+    "response_ms": 1498.71,
+    "usage": {
+      "input_tokens": 88,
+      "output_tokens": 29,
+      "estimated_usd": 0.0,
+      "latency_ms": 1498.67,
+      "cache_hit": false,
+      "grounding_replacements": 1
+    }
+  },
+  {
+    "id": 15,
+    "type": "multi",
+    "question": "How does a Python list differ from a tuple and how does a generator produce values?",
+    "facts": [
+      [
+        "Python-Basics.pdf",
+        1,
+        0
+      ],
+      [
+        "Python-Basics.pdf",
+        1,
+        1
+      ],
+      [
+        "Python-Basics.pdf",
+        3,
+        1
+      ]
+    ],
+    "expected_facts": [
+      "A Python list is an ordered mutable sequence.",
+      "A Python tuple is an ordered immutable sequence.",
+      "A generator produces values on demand during iteration."
+    ],
+    "answer": "A Python list is an ordered mutable sequence. [Python-Basics.pdf, p. 1]\n\nA Python tuple is an ordered immutable sequence. [Python-Basics.pdf, p. 1]\n\na generator produces values on demand during iteration [Python-Basics.pdf, p. 3]",
+    "citations": [
+      {
+        "document": "Python-Basics.pdf:981f27854968",
+        "page": 1,
+        "evidence": "A Python list is an ordered mutable sequence."
+      },
+      {
+        "document": "Python-Basics.pdf:981f27854968",
+        "page": 1,
+        "evidence": "A Python tuple is an ordered immutable sequence."
+      },
+      {
+        "document": "Python-Basics.pdf:981f27854968",
+        "page": 3,
+        "evidence": "a generator produces values on demand during iteration"
+      }
+    ],
+    "correct": true,
+    "source_accurate": true,
+    "declined": false,
+    "response_ms": 2328.72,
+    "usage": {
+      "input_tokens": 150,
+      "output_tokens": 39,
+      "estimated_usd": 0.0,
+      "latency_ms": 2328.68,
+      "cache_hit": false,
+      "grounding_replacements": 0
+    }
+  },
+  {
+    "id": 16,
+    "type": "absent",
+    "question": "What is the classroom learning rate?",
+    "facts": [],
+    "expected_facts": [],
+    "answer": "I could not find this in the selected documents.",
+    "citations": [],
+    "correct": true,
+    "source_accurate": true,
+    "declined": true,
+    "response_ms": 212.83,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_ms": 212.8,
+      "cache_hit": false,
+      "grounding_replacements": 0
+    }
+  },
+  {
+    "id": 17,
+    "type": "absent",
+    "question": "What is the maximum Python recursion depth?",
+    "facts": [],
+    "expected_facts": [],
+    "answer": "I could not find this in the selected documents.",
+    "citations": [],
+    "correct": true,
+    "source_accurate": true,
+    "declined": true,
+    "response_ms": 215.03,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_ms": 215.0,
+      "cache_hit": false,
+      "grounding_replacements": 0
+    }
+  },
+  {
+    "id": 18,
+    "type": "absent",
+    "question": "What is the capital of France?",
+    "facts": [],
+    "expected_facts": [],
+    "answer": "I could not find this in the selected documents.",
+    "citations": [],
+    "correct": true,
+    "source_accurate": true,
+    "declined": true,
+    "response_ms": 215.79,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_ms": 215.75,
+      "cache_hit": false,
+      "grounding_replacements": 0
+    }
+  },
+  {
+    "id": 19,
+    "type": "absent",
+    "question": "Who invented the Python programming language?",
+    "facts": [],
+    "expected_facts": [],
+    "answer": "I could not find this in the selected documents.",
+    "citations": [],
+    "correct": true,
+    "source_accurate": true,
+    "declined": true,
+    "response_ms": 207.78,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_ms": 207.74,
+      "cache_hit": false,
+      "grounding_replacements": 0
+    }
+  },
+  {
+    "id": 20,
+    "type": "absent",
+    "question": "What is the current price of gold?",
+    "facts": [],
+    "expected_facts": [],
+    "answer": "I could not find this in the selected documents.",
+    "citations": [],
+    "correct": true,
+    "source_accurate": true,
+    "declined": true,
+    "response_ms": 205.98,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_usd": 0.0,
+      "latency_ms": 205.93,
+      "cache_hit": false,
+      "grounding_replacements": 0
+    }
+  }
+]

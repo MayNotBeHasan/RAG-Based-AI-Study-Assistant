@@ -1,0 +1,65 @@
+{
+  "Machine-Learning.pdf": [
+    [
+      "Supervised learning uses labeled examples to learn a mapping from inputs to targets.",
+      "Unsupervised learning finds patterns in data without target labels.",
+      "The classroom dataset uses 70 percent for training, 15 percent for validation, and 15 percent for testing.",
+      "The training split updates model parameters, while the validation split guides model selection.",
+      "The test split estimates performance after model selection."
+    ],
+    [
+      "Overfitting occurs when a model learns training details that do not generalize well.",
+      "L2 regularization penalizes large weights using the sum of squared weights.",
+      "Early stopping ends training when validation performance stops improving.",
+      "Regularization and early stopping can reduce overfitting.",
+      "A learning rate controls the size of an optimization update."
+    ],
+    [
+      "Precision is the fraction of predicted positives that are true positives.",
+      "Recall is the fraction of actual positives that are true positives.",
+      "The F1 score is the harmonic mean of precision and recall.",
+      "Accuracy is the fraction of all predictions that are correct.",
+      "A confusion matrix counts true positives, false positives, true negatives, and false negatives."
+    ]
+  ],
+  "Statistics.pdf": [
+    [
+      "The arithmetic mean is the sum of observations divided by their count.",
+      "The median is the middle value of sorted observations.",
+      "The median is less sensitive to extreme values than the mean.",
+      "An outlier is an observation unusually far from the rest of the data."
+    ],
+    [
+      "Sample variance measures spread using squared deviations from the sample mean.",
+      "The sample variance divides the sum of squared deviations by n minus one.",
+      "Standard deviation is the square root of variance.",
+      "Standard deviation has the original units of the observations."
+    ],
+    [
+      "The standard error of the sample mean is the sample standard deviation divided by the square root of the sample size.",
+      "A confidence interval is produced by a procedure that covers the true parameter at its stated rate over repeated sampling.",
+      "A 95 percent confidence procedure covers the true parameter in about 95 percent of repeated samples under its assumptions.",
+      "Increasing sample size generally decreases the standard error of the mean."
+    ]
+  ],
+  "Python-Basics.pdf": [
+    [
+      "A Python list is an ordered mutable sequence.",
+      "A Python tuple is an ordered immutable sequence.",
+      "The append method adds one item to the end of a list.",
+      "A list can contain values of different types."
+    ],
+    [
+      "A dictionary maps hashable keys to values.",
+      "Dictionary keys must be hashable.",
+      "A set stores distinct elements and does not preserve a positional order.",
+      "The get method returns a dictionary value or a default when the key is missing."
+    ],
+    [
+      "A generator function uses yield to produce values lazily.",
+      "A generator produces values on demand during iteration.",
+      "A list comprehension constructs a list eagerly.",
+      "A generator expression produces values lazily without building a full list."
+    ]
+  ]
+}

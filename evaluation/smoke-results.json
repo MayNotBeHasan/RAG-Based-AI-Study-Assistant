@@ -1,0 +1,37 @@
+{
+  "health": {
+    "status": "ok"
+  },
+  "documents": 3,
+  "answer": {
+    "answer": "The F1 score is the harmonic mean of precision and recall. [Machine-Learning.pdf, p. 3]",
+    "citations": [
+      {
+        "document": "Machine-Learning.pdf:adb7c0d697f9",
+        "page": 3,
+        "evidence": "The F1 score is the harmonic mean of precision and recall."
+      }
+    ],
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 17,
+      "estimated_usd": 0.0,
+      "latency_ms": 705.6,
+      "cache_hit": false,
+      "grounding_replacements": 1
+    }
+  },
+  "stream_events": 4,
+  "abstained": "I could not find this in the selected documents.",
+  "practice_count": 5,
+  "invalid_status": 400,
+  "usage": {
+    "requests": 3,
+    "input_tokens": 36,
+    "output_tokens": 17,
+    "estimated_usd": 0.0,
+    "average_latency_ms": 264.64,
+    "cache_hits": 1,
+    "grounding_replacements": 1
+  }
+}

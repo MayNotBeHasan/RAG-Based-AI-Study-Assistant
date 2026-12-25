@@ -1,0 +1,4 @@
+Exercise instruction: Explain why the claim that the median always equals the mean is false.
+The median is the middle value of sorted observations.
+The arithmetic mean is the sum of observations divided by their count.
+The median and mean can differ when observations are unevenly distributed.
